@@ -10,12 +10,11 @@
     "tailwind",
     "tailwindcss"
   ],
-  "author": "Matt Daneshvar",
+  "author": "Mikhail",
   "homepage": "https://sailui.github.io/",
   "contributors": [
-    "Matt Daneshvar <matt.daneshvar@gmail.com>"
+    "Mikhail"
   ],
-  "license": "MIT",
   "dependencies": {
     "@tailwindcss/forms": "^0.4.0",
     "tinycolor2": "^1.4.2"
